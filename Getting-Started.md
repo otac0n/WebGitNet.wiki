@@ -7,6 +7,7 @@ Prerequisites
 -------------
 
 WebGit.NET requires the following components to be installed on a server in order to function properly:
+
 1.  IIS
 2.  ASP.NET MVC 3 (optional, if you choose to bin-deploy MVC on your server)
 3.  [msysgit](http://code.google.com/p/msysgit/downloads/list)
