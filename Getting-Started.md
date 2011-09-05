@@ -15,7 +15,7 @@ WebGit.NET requires the following components to be installed on a server in orde
 Set-up
 ------
 
-WebGit .NET can be set up just like any other ASP.NET MVC app.  MSDN has resources on how to deploy an MVC app here: http://msdn.microsoft.com/en-us/library/bb386521.aspx
+WebGit .NET can be set up just like any other ASP.NET MVC app.  MSDN has resources on how to deploy an MVC app here: http://msdn.microsoft.com/en-us/library/bb386521.aspx  Usually, this should be as simple as unzipping the latest release into the "wwwroot" folder, and marking it as an application with the IIS manager.
 
 Once WebGit .NET has been deployed to your server, there are a few customizations that need to be made.  First you need to set-up your repositories' path, next you need to point WebGit .NET at your installation of Git, and finally you may choose to add a custom post-create script, to be run after WebGit .NET creates a repository.
 
