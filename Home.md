@@ -9,3 +9,4 @@ Thanks to these projects for making WebGit.NET possible:
 * [SHJS](http://shjs.sourceforge.net/) - GPL
 * [jQuery](http://jquery.com/) - MIT / GPL
 * [Raphaël](http://raphaeljs.com/) and [gRaphaël](http://raphaeljs.com/) - MIT
+* [MarkdownSharp](http://code.google.com/p/markdownsharp/) - MIT
