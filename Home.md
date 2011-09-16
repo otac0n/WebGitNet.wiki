@@ -10,3 +10,4 @@ Thanks to these projects for making WebGit.NET possible:
 * [jQuery](http://jquery.com/) - MIT / GPL
 * [Raphaël](http://raphaeljs.com/) and [gRaphaël](http://raphaeljs.com/) - MIT
 * [MarkdownSharp](http://code.google.com/p/markdownsharp/) - MIT
+* [Castle Windsor](http://www.castleproject.org/container/) - Apache
